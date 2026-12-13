@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — VoiceLab</title>
+  <style>
+    :root {
+      --bg: #0a0c14;
+      --surface: #131726;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.15), transparent 45%),
+                  radial-gradient(circle at bottom right, rgba(129, 140, 248, 0.14), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header {
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    .notice {
+      background: var(--green-soft);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 16px;
+      color: #d1fae5;
+      font-size: 14.5px;
+    }
+    .notice strong {
+      color: #34d399;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 14.5px;
+      margin: 0 0 10px;
+    }
+    p:last-child, ol:last-child, ul:last-child { margin-bottom: 0; }
+    ol, ul {
+      padding-left: 20px;
+      margin: 0 0 10px;
+    }
+    li { margin-bottom: 8px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge">VoiceLab • com.voicelab.app</div>
+      <h1>Account &amp; Data Deletion</h1>
+      <p class="meta">App Developer: VoiceLab &nbsp;|&nbsp; Package ID: com.voicelab.app</p>
+    </header>
+
+    <div class="notice">
+      <strong>No Account Required:</strong> VoiceLab does not create, require, or store user accounts on any external server. All recordings, titles, categories, and practice data are stored exclusively on your device.
+    </div>
+
+    <section class="card">
+      <h2>1. How to Delete Individual Recordings in the App</h2>
+      <ol>
+        <li>Open <strong>VoiceLab</strong> on your Android device.</li>
+        <li>Go to the <strong>History</strong> tab (check either <strong>Saved</strong> or <strong>Temp</strong>).</li>
+        <li>Swipe left on any recording card or tap the <strong>Delete</strong> (trash) icon, then confirm deletion.</li>
+        <li>You can also open any recording and tap the top-right <strong>Delete</strong> icon to remove both the metadata and the audio file immediately.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>2. Automatic Deletion of Temporary Takes</h2>
+      <p>
+        Any recording saved as a <strong>Temporary Take</strong> is automatically deleted from your device&rsquo;s
+        cache and database after <strong>2 hours</strong>, unless you explicitly choose to save it permanently.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. How to Delete All App Data Permanently</h2>
+      <ol>
+        <li><strong>Option A — Uninstall the App:</strong> Uninstall <strong>VoiceLab</strong> from your Android device. This immediately and permanently deletes all internal audio files, SQLite database records, and preferences.</li>
+        <li><strong>Option B — Clear App Storage:</strong> Open Android <strong>Settings &rarr; Apps &rarr; VoiceLab &rarr; Storage &amp; cache &rarr; Clear storage</strong>.</li>
+        <li><strong>Optional Exported Backups:</strong> If you manually exported any <code>.vjb</code> backup files to your public <code>Download/VoiceJournal/</code> folder, remove them using your device&rsquo;s Files app.</li>
+      </ol>
+    </section>
+
+    <section class="card">
+      <h2>4. Data Retention &amp; Third-Party Ad Data</h2>
+      <ul>
+        <li><strong>VoiceLab Servers:</strong> Zero user data is stored or retained on VoiceLab servers. Local deletions take effect immediately.</li>
+        <li><strong>Google AdMob:</strong> Diagnostic and advertising identifier data processed by Google AdMob is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>. You can reset your Advertising ID in Android <strong>Settings &rarr; Google &rarr; Ads</strong>.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>5. Request Assistance</h2>
+      <p>
+        If you need help deleting data or have any privacy questions, contact us at
+        <a href="mailto:arisesoloapp@gmail.com?subject=VoiceLab%20Data%20Deletion%20Request">arisesoloapp@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 VoiceLab (com.voicelab.app) &nbsp;&bull;&nbsp;
+      <a href="voicelab-privacy-policy.html">Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>

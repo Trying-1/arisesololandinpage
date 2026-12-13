@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — VoiceLab</title>
+  <style>
+    :root {
+      --bg: #0a0c14;
+      --surface: #131726;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #818cf8;
+      --accent-soft: rgba(129, 140, 248, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top left, rgba(129, 140, 248, 0.16), transparent 45%),
+                  radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.12), transparent 45%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .header {
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(129, 140, 248, 0.35);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    p, li {
+      color: #cbd5e1;
+      font-size: 14.5px;
+      margin: 0 0 10px;
+    }
+    p:last-child, ul:last-child { margin-bottom: 0; }
+    ul {
+      padding-left: 20px;
+      margin: 0 0 10px;
+    }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="badge">VoiceLab • com.voicelab.app</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: December 8, 2026 &nbsp;|&nbsp; Last Updated: December 13, 2026</p>
+    </header>
+
+    <section class="card">
+      <h2>1. Overview &amp; Offline-First Design</h2>
+      <p>
+        VoiceLab (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the App&rdquo;) respects your privacy.
+        VoiceLab is designed as an offline-first voice recording, speaking practice, and reading studio.
+        We do not require user accounts, and we do not upload, collect, or store your voice recordings,
+        scripts, or journals on external servers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Information Processed Locally on Your Device</h2>
+      <ul>
+        <li><strong>Audio Recordings:</strong> Voice takes, temporary warm-ups, and practice recordings are stored locally in your device&rsquo;s private app storage (or temporary cache for 2-hour ephemeral takes).</li>
+        <li><strong>App Data &amp; Preferences:</strong> Recording titles, categories, durations, word logs, and theme preferences are stored locally on your device using SQLite and SharedPreferences.</li>
+        <li><strong>Local Backups:</strong> If you choose to export a backup archive (<code>.vjb</code>), it is saved locally to your device storage under your direct control.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Device Permissions We Request</h2>
+      <ul>
+        <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used strictly when you tap Record to capture your voice. Audio is never recorded in the background without your action.</li>
+        <li><strong>Media &amp; Storage Access:</strong> Used only when you import videos for practice, export backups, or save assets to device storage.</li>
+        <li><strong>Internet (<code>INTERNET</code>):</strong> Used to load typography resources and serve advertisements via Google AdMob.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Third-Party Advertising (Google AdMob)</h2>
+      <p>
+        VoiceLab uses Google AdMob to display advertisements. Google AdMob may collect and process
+        device identifiers (such as the Android Advertising ID), IP address, app interaction data,
+        and diagnostic information to deliver, personalize, and measure ads in accordance with
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google&rsquo;s Privacy Policy</a>.
+      </p>
+      <p>
+        You can reset or opt out of personalized advertising anytime in your Android device settings under
+        <strong>Settings &rarr; Google &rarr; Ads</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Data Retention &amp; Deletion</h2>
+      <p>You have full control over all data stored by VoiceLab:</p>
+      <ul>
+        <li><strong>Automatic Expiry:</strong> Temporary takes automatically expire and are deleted after 2 hours.</li>
+        <li><strong>In-App Deletion:</strong> You can delete any individual recording, journal, or word entry at any time inside the app.</li>
+        <li><strong>Complete Removal:</strong> Uninstalling VoiceLab or clearing app storage permanently removes all local app data. See our <a href="voicelab-account-deletion.html">Data &amp; Account Deletion page</a> for step-by-step instructions.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>6. Children&rsquo;s Privacy</h2>
+      <p>
+        VoiceLab is not directed to children under the age of 13 (or the applicable age of digital consent
+        in your jurisdiction). We do not knowingly collect personal information from children.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page
+        with an updated &ldquo;Last Updated&rdquo; date.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Contact Us</h2>
+      <p>
+        If you have any questions or privacy requests regarding VoiceLab, please contact us at
+        <a href="mailto:arisesoloapp@gmail.com">arisesoloapp@gmail.com</a>.
+      </p>
+    </section>
+
+    <footer class="footer">
+      &copy; 2026 VoiceLab (com.voicelab.app) &nbsp;&bull;&nbsp;
+      <a href="voicelab-account-deletion.html">Data &amp; Account Deletion</a>
+    </footer>
+  </main>
+</body>
+</html>
